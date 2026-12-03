@@ -6,6 +6,7 @@
 <a href="https://twitter.com/nhr_rob" target="blank"><img align="left" src="icons/twitter.svg" alt="nhrrob" width="22px" /></a>
 <a href="https://linkedin.com/in/nhrrob" target="blank"><img align="left" src="icons/linkedin.svg" alt="nhrrob" width="22px" /></a>
 <a href="https://nazmulrobin.com" target="blank">Website</a>
+<a href="https://nazmulrobin.com/blog/" target="blank">Blog</a>
 <a href="https://www.youtube.com/c/NazmulHasanRobinNHR" target="blank">Youtube</a>
 <br />
 
